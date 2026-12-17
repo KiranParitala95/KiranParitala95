@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Kiran%20Paritala&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%20AI%20Engineer&descAlignY=58&descSize=20"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Kiran%20Chowdary&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%20AI%20Engineer&descAlignY=58&descSize=20"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+AI+pipelines+%26+agentic+systems;RAG+%C2%B7+Multi-Agent+AI+%C2%B7+LLM+Evaluation;Lakehouses+%C2%B7+Streaming+%C2%B7+Petabyte-Scale+Data;Python+%C2%B7+Spark+%C2%B7+Databricks+%C2%B7+AWS+%2F+Azure+%2F+GCP" alt="Typing SVG"/>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/kiran-chowdary95"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:kiranparitala95@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:kiranchowdaryk2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/KiranParitala95"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=KiranParitala95&label=Profile%20views&color=38BDF8&style=for-the-badge" alt="Profile views"/>
 
@@ -234,7 +234,7 @@ Real-time IoT sensor pipeline — REST API ingestion, PySpark transformations, d
 
 **Open to Data Engineering and AI Engineering roles across the USA**
 
-<a href="mailto:kiranparitala95@gmail.com">kiranparitala95@gmail.com</a> ·
+<a href="mailto:kiranchowdaryk2001@gmail.com">kiranchowdaryk2001@gmail.com</a> ·
 <a href="https://www.linkedin.com/in/kiran-chowdary95">LinkedIn</a> ·
 <a href="https://github.com/KiranParitala95">GitHub</a>
 
